@@ -3,6 +3,7 @@
 **Project:** ATM and Banking System  
 **Software:** StarUML  
 **Domain:** Banking and Financial Services  
+**📚 Subject:** Software Engineering / UML Modeling <br>
 **Diagram Type:** Unified Modeling Language (UML)
 
 | Details | Information |
@@ -81,7 +82,7 @@ A Use Case Diagram is a behavioural UML diagram that represents the interactions
 
 ### Output
 
-![Use Case Diagram](images/use-case-diagram.png)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ebf4cdb6-82d9-449d-b240-dfaa056beca1" />
 
 ---
 
@@ -101,7 +102,8 @@ A Class Diagram is a structural UML diagram that represents the static structure
 
 ### Output
 
-![Class Diagram](images/class-diagram.png)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/0636f1dc-dca2-4318-88f5-82123e54b917" />
+
 
 ---
 
@@ -132,7 +134,8 @@ It focuses on the relationships and message exchanges between objects rather tha
 
 ### Output
 
-![Communication Diagram](images/communication-diagram.png)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/15165221-7b95-4d53-b858-a15204b18a12" />
+
 
 ---
 
@@ -151,8 +154,8 @@ It provides a clear representation of the system architecture and shows the depe
 5. **Data Access Package:** Communicates with the database and core banking system.
 
 ### Output
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/040e7092-2834-4608-8974-47bbb7156c95" />
 
-![Package Diagram](images/package-diagram.png)
 
 ---
 
@@ -179,7 +182,8 @@ An Activity Diagram is a behavioural UML diagram that represents the workflow of
 
 ### Output
 
-![Activity Diagram](images/activity-diagram.png)
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/babb70e8-6d8a-43cc-9263-d3cc065e82b6" />
+
 
 ---
 
@@ -221,8 +225,8 @@ It illustrates how different objects interact with each other to complete a part
 - Helps developers understand communication between components.
 
 ### Output
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4a4bcc2d-fd42-473c-bb1b-961474020db6" />
 
-![Sequence Diagram](images/sequence-diagram.png)
 
 ---
 
@@ -234,5 +238,3 @@ Thus, the ATM and Banking System was successfully designed and modeled using Sta
 
 ---
 
-**🛠️ Tool Used:** StarUML  
-**📚 Subject:** Software Engineering / UML Modeling
